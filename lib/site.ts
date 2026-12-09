@@ -1,9 +1,9 @@
 export const site = {
   name: "Creativa Labs",
   legalName: "Creativa Labs",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://creativalabs.vercel.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://creativalabs.vercel.app",
   email: "creativalabs.ai@gmail.com",
-  website: "creativalabs.vercel.com",
+  website: "creativalabs.vercel.app",
   location: "India · Working with businesses globally.",
   description:
     "Creativa Labs is an AI-first technology company engineering bespoke intelligent solutions for businesses across industries.",

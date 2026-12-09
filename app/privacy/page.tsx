@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Creativa Labs collects, uses and protects the information you share through creativalabs.vercel.com.",
+    "How Creativa Labs collects, uses and protects the information you share through creativalabs.vercel.app.",
   alternates: { canonical: "/privacy" },
 };
 

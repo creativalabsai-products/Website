@@ -32,7 +32,7 @@ Copy `.env.example` to `.env.local` and fill in what you need.
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical URL used in metadata, sitemap and emails. Defaults to `https://creativalabs.vercel.com`. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL used in metadata, sitemap and emails. Defaults to `https://creativalabs.vercel.app`. |
 | `RESEND_API_KEY` | Resend API key. Forms return a transparent "not configured" state until this is set. |
 | `EMAIL_FROM` | Sender identity, e.g. `Creativa Labs <onboarding@resend.dev>` (or a verified custom domain). |
 | `BOOKING_TO_EMAIL` | Inbox that receives consultation requests. |
